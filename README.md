@@ -1,1 +1,3 @@
 # actividad_m3_l3
+La condición que me resultó más intuitiva fue la decisión múltiple con elif, puesto que mantiene una estructura casi estática que solo varía al inicio y al final de la estructura (if y else, respectivamente).
+Respecto a los casos donde usaría condiciones anidadas en un programa real, según mi ivestigación, serían utilizadas en la validación de formularios y seguridad, en la lógica de vídeojuegos, en el procesamiento de pagos e-commerce y en categorización y rangos. 
